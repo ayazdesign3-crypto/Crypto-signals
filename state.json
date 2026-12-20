@@ -1,9 +1,26 @@
 {
- "open": [],
- "day": "2026-12-19",
- "R": 3.28,
- "trades": 10,
- "wins": 6,
- "losses": 2,
- "halted": true
+ "open": [
+  {
+   "sym": "UUSDT",
+   "side": "SHORT",
+   "chg": -0.009,
+   "vol": 35588003.76222,
+   "entry": 1.00064,
+   "sl0": 1.00464256,
+   "stop": 1.00464256,
+   "tp": 0.99263488,
+   "be": 0.99663744,
+   "sl_pct": 0.4,
+   "lev": 10,
+   "opened": 1797730200000,
+   "last_seen": 1797730200000,
+   "be_moved": false
+  }
+ ],
+ "day": "2026-12-20",
+ "R": 0.0,
+ "trades": 1,
+ "wins": 0,
+ "losses": 0,
+ "halted": false
 }
